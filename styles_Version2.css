@@ -1,0 +1,11 @@
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+.card { box-shadow: 0 1px 4px rgba(0,0,0,0.04); }
+.table-responsive { overflow-x: auto; }
+.navbar-brand { font-weight: 600; }
+.badge-player { font-size: 0.78rem; }
+.sidebar { min-width: 240px; }
+.charts .card-body { min-height: 200px; display:flex; align-items:center; justify-content:center; }
+@media (max-width: 991px) {
+  .charts .card-body { min-height: 160px; }
+}
+.modal-dialog { max-width: 900px; }

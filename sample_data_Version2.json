@@ -1,0 +1,38 @@
+[
+  {
+    "userid": "1001",
+    "username": "alice",
+    "date": "2026-01-02",
+    "primary_player": "Iga Swiatek",
+    "backup_player": "Aryna Sabalenka",
+    "status": "active",
+    "submit_time": "2026-01-02T12:34:56"
+  },
+  {
+    "userid": "1002",
+    "username": "bob",
+    "date": "2026-01-03",
+    "primary_player": "Aryna Sabalenka",
+    "backup_player": "Coco Gauff",
+    "status": "active",
+    "submit_time": "2026-01-03T08:21:10"
+  },
+  {
+    "userid": "1003",
+    "username": "carol",
+    "date": "2026-01-04",
+    "primary_player": "Coco Gauff",
+    "backup_player": "Iga Swiatek",
+    "status": "eliminated",
+    "submit_time": "2026-01-04T19:05:00"
+  },
+  {
+    "userid": "1004",
+    "username": "dave",
+    "date": "2026-01-04",
+    "primary_player": "Iga Swiatek",
+    "backup_player": "Ons Jabeur",
+    "status": "active",
+    "submit_time": "2026-01-04T21:00:00"
+  }
+]
